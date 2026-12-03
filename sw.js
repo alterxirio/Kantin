@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kantin-kvks-v1';
+const CACHE_NAME = 'kantin-kvks-v2';
 const APP_FILES = [
   './',
   './index.html',
@@ -6,8 +6,8 @@ const APP_FILES = [
   './js/app.js',
   './manifest.json',
   './img/logo.png',
-  './img/icons/icon-192.png',
-  './img/icons/icon-512.png'
+  './img/icon-192.png',
+  './img/icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
